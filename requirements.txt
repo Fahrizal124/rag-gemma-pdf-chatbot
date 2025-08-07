@@ -1,0 +1,7 @@
+requests
+pypdf
+langchain
+chromadb
+sentence-transformers
+gradio
+python-dotenv  # jika Anda pakai .env untuk API key
